@@ -7,6 +7,3 @@
   * Join Other Players: If you want to know who to beat, select "High Scores". To join fellow space travelers in the fight, select "Multiplayer" then select "Connect" on the Multiplayer window to connect to other players or "Refresh" to view their updated game status.
 
   * Cheat: Set Cheat Mode to "On" and select a level to skip to that level in game play.
-
-|Pages|[Screen Shots](ScreenShots.md)|[Test Plan](TestPlan.md)|[Instructions](Instructions.md)|[Bugs](Bugs.md)|[Roles](Roles.md)|[Features](Features.md)|[Road Map](RoadMap.md)|[Project Proposal](ProjectProposal.md)|
-|:----|:-----------------------------|:-----------------------|:------------------------------|:--------------|:----------------|:----------------------|:---------------------|:-------------------------------------|
