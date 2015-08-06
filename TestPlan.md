@@ -38,8 +38,4 @@
   1. You should be taken to level 3 in the game.
   1. Run your ship over an asteroid, alien, and/or projectile. Nothing should happen and gameplay should continue as usual. Your score will not be saved to the high scores list while on cheat mode.
 
-
-
-
-|Pages|[Screen Shots](ScreenShots.md)|[Test Plan](TestPlan.md)|[Instructions](Instructions.md)|[Bugs](Bugs.md)|[Roles](Roles.md)|[Features](Features.md)|[Road Map](RoadMap.md)|[Project Proposal](ProjectProposal.md)|
-|:----|:-----------------------------|:-----------------------|:------------------------------|:--------------|:----------------|:----------------------|:---------------------|:-------------------------------------|
+--
